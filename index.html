@@ -7,22 +7,77 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   
   <title>Frontend Mentor | QR code component</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <style>
-    .attribution { font-size: 11px; text-align: center; }
+    *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    .attribution { font-size: 1rem ;
+      text-align: center; 
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+    }
     .attribution a { color: hsl(228, 45%, 44%); }
+    .code-img{ 
+      height: auto; 
+      width: 100%;
+      max-width: 280px;
+      margin: 1rem auto;
+      border-radius: 3%;
+    }
+    #code-img{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    body{
+      background-color: hsl(209, 100%, 95%);
+      font-family: "Outfit", sans-serif;
+    }
+    .body-writeup{
+      text-align: center;
+    }
+    .body-writeup h3{
+      font-weight: 700;
+      color: hsl(218, 44%, 22%);
+    }
+    .body-writeup p{
+      margin-top: 1rem;
+      color: hsl(216, 15%, 48%);
+      font-size: 0.9rem;
+      font-weight: 400;
+    }
+    .container{
+      background-color: white;
+      height: 60%;
+      width: 20vw;
+      padding: 0rem 1rem;
+      padding-bottom: 2rem;
+      margin: 0 auto;
+      margin-top: 10%;
+      border-radius: 5%;
+    }
   </style>
 </head>
 <body>
+ <div class="body-background">
+  <div class="container">
+    <div id="code-img">
+    <img class="code-img" src="./images/image-qr-code.png" alt="">
+    </div>
+  <div class="body-writeup">
+  <h3>Improve your front-end skills by building projects</h3>
 
-  Improve your front-end skills by building projects
-
-  Scan the QR code to visit Frontend Mentor and take your coding skills to the next level
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
+  <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+  </div>
+  </div>
   </div>
 </body>
 </html>
